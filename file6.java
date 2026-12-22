@@ -6,6 +6,8 @@ public class EvenOdd {
             System.out.println("Even Number");
         } else {
             System.out.println("Odd Number");
+            System.out.println("Odd Number");
+            System.out.println("Odd Number");g
         }
     }
 }
